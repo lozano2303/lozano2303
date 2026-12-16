@@ -667,11 +667,11 @@ Y a todas las personas que me apoyaron, aunque no aparezcan aquí. 🙏
 ### 📈 Actividad reciente
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/lozano2303/capysoft-payment-sandbox/pull/1) in [lozano2303/capysoft-payment-sandbox](https://github.com/lozano2303/capysoft-payment-sandbox)
-2. 💪 Opened PR [#1](https://github.com/lozano2303/capysoft-payment-sandbox/pull/1) in [lozano2303/capysoft-payment-sandbox](https://github.com/lozano2303/capysoft-payment-sandbox)
-3. 🎉 Merged PR [#3](https://github.com/TheJhampierBoy/TuEvento-Docs/pull/3) in [TheJhampierBoy/TuEvento-Docs](https://github.com/TheJhampierBoy/TuEvento-Docs)
-4. 💪 Opened PR [#3](https://github.com/TheJhampierBoy/TuEvento-Docs/pull/3) in [TheJhampierBoy/TuEvento-Docs](https://github.com/TheJhampierBoy/TuEvento-Docs)
-5. 🎉 Merged PR [#203](https://github.com/lozano2303/TuEvento/pull/203) in [lozano2303/TuEvento](https://github.com/lozano2303/TuEvento)
+1. 🎉 Merged PR [#4](https://github.com/lozano2303/capysoft-payment-sandbox/pull/4) in [lozano2303/capysoft-payment-sandbox](https://github.com/lozano2303/capysoft-payment-sandbox)
+2. 💪 Opened PR [#4](https://github.com/lozano2303/capysoft-payment-sandbox/pull/4) in [lozano2303/capysoft-payment-sandbox](https://github.com/lozano2303/capysoft-payment-sandbox)
+3. 🚀 Published release [1.2.0 — Checkout para integradores](https://github.com/lozano2303/capysoft-payment-sandbox/releases/tag/v1.2.0) in [lozano2303/capysoft-payment-sandbox](https://github.com/lozano2303/capysoft-payment-sandbox)
+4. 🎉 Merged PR [#3](https://github.com/lozano2303/capysoft-payment-sandbox/pull/3) in [lozano2303/capysoft-payment-sandbox](https://github.com/lozano2303/capysoft-payment-sandbox)
+5. 💪 Opened PR [#3](https://github.com/lozano2303/capysoft-payment-sandbox/pull/3) in [lozano2303/capysoft-payment-sandbox](https://github.com/lozano2303/capysoft-payment-sandbox)
 <!--END_SECTION:activity-->
 
 <details>
